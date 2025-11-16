@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1763296682 source:/home/zypher/Documents/cpp/studentApp/StudentManager.cpp
+	<iostream>
+	"StudentManager.h"
+
+1763294311 /home/zypher/Documents/cpp/studentApp/StudentManager.h
+	"Student.h"
+	<vector>
+	<mutex>
+
+1763294069 /home/zypher/Documents/cpp/studentApp/Student.h
+	<string>
+
+1763297922 source:/home/zypher/Documents/cpp/studentApp/ThreadTasks.cpp
+	<iostream>
+	<fstream>
+	"ThreadTasks.h"
+	<thread>
+	<chrono>
+
+1763297305 /home/zypher/Documents/cpp/studentApp/ThreadTasks.h
+	"StudentManager.h"
+
+1763297800 source:/home/zypher/Documents/cpp/studentApp/Student.cpp
+	"Student.h"
+	<iostream>
+
+1763297885 source:/home/zypher/Documents/cpp/studentApp/main.cpp
+	<iostream>
+	<thread>
+	"StudentManager.h"
+	"ThreadTasks.h"
+
